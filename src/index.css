@@ -1,0 +1,30 @@
+:root {
+  /* Brand colours */
+  --color-primary: #2563EB;
+  --color-dark: #111827;
+  --color-light: #F8FAFC;
+  --color-white: #FFFFFF;
+
+  /* Secondary colours */
+  --color-muted: #64748B;
+  --color-border: #E2E8F0;
+
+  /* Typography */
+  --font-heading: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-white);
+  color: var(--color-dark);
+  font-family: var(--font-body);
+}
