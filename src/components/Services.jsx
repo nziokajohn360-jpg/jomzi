@@ -16,7 +16,7 @@ function Services(){
     ];
 
     return(
-        <section className="services-section">
+        <section className="services-section" id="services">
             <div className="services-header">
 
                 <span>WHAT WE DO</span>

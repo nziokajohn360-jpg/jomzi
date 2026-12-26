@@ -1,20 +1,20 @@
-import { useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Services from "./components/Services";
-import ProductStatus from "./components/ProductStatus";
 import ContactForm from "./components/ContactForm";
 import About from "./components/About";
 import Products from "./components/Products";
 import Cta from "./components/Cta";
+import Pricing from "./components/Pricing";
+import { Routes, Route } from "react-router-dom";
+import PricingPage from "./components/PricingPage";
 import './App.css'
 
-function App() {
+function HomePage() {
+  return (
+    <>
 
- return (
-    <div>
-
-      <Navbar brandName="JOMZI" tagLine="Technology that moves businesses forward."/>
+      <Navbar brandName="JOMZI" tagLine="Technology that moves businesses forward." />
 
       <Hero />
 
@@ -24,13 +24,23 @@ function App() {
 
       <Products />
 
+      <Pricing />
+
       <Cta />
 
       <ContactForm />
 
-    </div>
+    </>
   );
-
 }
 
-export default App
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/pricing" element={<PricingPage />} />
+    </Routes>
+  );
+}
+
+export default App;
