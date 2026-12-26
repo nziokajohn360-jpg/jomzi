@@ -6,7 +6,7 @@ function Products() {
             category: "Automotive Marketplace",
             description: "A vehicle marketplace connecting car buyers, sellers, dealers and brokers across Kenya.",
             status: "Live",
-            image: `${import.meta.env.BASE_URL}images/product-placeholder.jpg`,
+            image: `${import.meta.env.BASE_URL}images/avantadrive-homepage.png`,
             link: "https://avantadrive.com",
             features: [
                 "Vehicle Listings",
